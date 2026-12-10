@@ -1,0 +1,3 @@
+[submodule "themes/minedocs-theme"]
+	path = themes/minedocs-theme
+	url = https://github.com/maysara-elshewehy/minedocs-theme.git

@@ -1,0 +1,34 @@
+{
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/.jj": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        ".vscode": true,
+        "archetypes": true,
+        ".github": true,
+        ".hugo_build.lock": true,
+        ".gitignore": true,
+        ".gitmodules": true,
+        "resources": true,
+        "public": true,
+        "go.mod": true,
+        "go.sum": true,
+        "hugo.toml": true
+    },
+    "hide-files.files": [
+        ".vscode",
+        "archetypes",
+        ".github",
+        ".hugo_build.lock",
+        ".gitignore",
+        ".gitmodules",
+        "resources",
+        "public",
+        "go.mod",
+        "go.sum",
+        "hugo.toml"
+    ]
+}
